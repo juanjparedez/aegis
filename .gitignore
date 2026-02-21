@@ -1,0 +1,32 @@
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# IDE & editor tools
+.cursor/
+.continue/
+.agent/
+.antigravity/
+.vscode/
+
+# AI assistants (personal config)
+.claude/
+.agents/
+.personal/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build & cache
+*.tsbuildinfo
+web/dist/

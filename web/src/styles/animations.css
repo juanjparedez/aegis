@@ -1,0 +1,159 @@
+/* Thinking indicator dots animation */
+.thinking-dots span {
+  color: #1668dc;
+  font-size: 18px;
+  animation: thinking-bounce 1.4s infinite ease-in-out both;
+}
+
+.thinking-dots span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.thinking-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.thinking-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes thinking-bounce {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* Thinking pulse on avatar */
+.thinking-pulse {
+  animation: pulse-glow 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Cursor blink for streaming */
+.cursor-blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Streaming dot pulse */
+.streaming-dot {
+  display: inline-block;
+  color: #1668dc;
+  animation: dot-pulse 1.2s infinite ease-in-out;
+}
+
+@keyframes dot-pulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* Message fade-in animation */
+.message-enter {
+  animation: message-fade-in 0.3s ease-out;
+}
+
+@keyframes message-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Message actions hover reveal */
+.message-row .message-actions {
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.message-row:hover .message-actions {
+  opacity: 1;
+}
+
+/* Chat input focus glow */
+.chat-input-box {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chat-input-box:focus-within {
+  border-color: #1668dc !important;
+  box-shadow: 0 0 0 2px rgba(22, 104, 220, 0.15);
+}
+
+/* Config panel collapse */
+.config-panel {
+  overflow: hidden;
+  transition: max-height 0.25s ease, opacity 0.2s ease, padding 0.25s ease;
+}
+
+.config-panel.collapsed {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.config-panel.expanded {
+  max-height: 80px;
+  opacity: 1;
+}
+
+/* Task list table overrides */
+.aegis-task-table .ant-table {
+  background: transparent !important;
+}
+
+.aegis-task-table .ant-table-thead > tr > th {
+  background: #0f0f0f !important;
+  color: #555 !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #1a1a1a !important;
+  padding: 6px 12px !important;
+}
+
+.aegis-task-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #141414 !important;
+  padding: 8px 12px !important;
+  background: transparent !important;
+}
+
+.aegis-task-table .ant-table-tbody > tr:hover > td {
+  background: #141414 !important;
+}
+
+.aegis-task-table .ant-table-column-sorter {
+  color: #444 !important;
+}
